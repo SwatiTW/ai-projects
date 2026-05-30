@@ -172,4 +172,4 @@ After completing these projects, you can:
 
 **Happy Learning! 🎓**
 
-If you find these projects helpful, please star ⭐ this repository!
+If you find these projects helpful, please star ⭐ this repository or buy me some beer!!
